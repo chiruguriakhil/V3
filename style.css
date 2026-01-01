@@ -1,0 +1,10 @@
+body{margin:0;font-family:serif;background:#fff}
+.page{display:none;min-height:100vh;padding:20px;text-align:center}
+.page.active{display:block}
+.colorful{background:linear-gradient(45deg,#ff4d6d,#ffb703,#8338ec);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.glow-btn{padding:12px 26px;margin:12px;font-size:16px;border:none;border-radius:30px;background:#d6336c;color:#fff;box-shadow:0 0 18px #ff85a2}
+.danger{background:#555}
+.btn-row{display:flex;justify-content:center;gap:20px}
+.para{max-width:800px;margin:20px auto;padding:18px;line-height:1.7}
+.glow-box{border:2px solid #ffb703;box-shadow:0 0 15px #ffd166;border-radius:20px}
+input{width:90%;padding:10px;margin:6px}

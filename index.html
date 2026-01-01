@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marriage Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flowers"></div>
+
+<div id="app">
+<section class="page active" id="page1">
+<h1 class="colorful">We are getting Married Through This Application<br>By the Grace of the Lord Jesus Christ 💖</h1>
+<div class="couple"><div>🤵 Akhil</div><div>👰 Mamatha</div></div>
+<button class="glow-btn" onclick="goToPage(2)">Start</button>
+</section>
+
+<section class="page" id="page2">
+<h2 class="colorful">Love • Marriage • God</h2>
+<div id="quoteBox" class="para glow-box"></div>
+<button class="glow-btn" onclick="nextQuote()">Continue</button>
+</section>
+
+<section class="page" id="page3">
+<h2 class="colorful">Will you be my wife?</h2>
+<div class="btn-row">
+<button class="glow-btn" onclick="goToPage(4)">Yes - I will be</button>
+<button class="glow-btn danger" onclick="lockPage()">No - I am not interested</button>
+</div>
+</section>
+
+<div id="lockPopup">
+<div class="popup glow-box">
+<p>Enter Password</p>
+<input type="number" id="lockPass">
+<button class="glow-btn" onclick="unlock()">Unlock</button>
+</div>
+</div>
+
+<section class="page" id="page4">
+<h2 class="colorful">Marriage Certificate Details</h2>
+<div class="para glow-box">
+<b>Groom:</b> Chiruguri Akhil<br>
+<b>Father:</b> Chiruguri Ismail<br>
+<b>Mother:</b> Chiruguri Guravamma<br>
+<b>Place:</b> Nallagarlapadu
+</div>
+<div class="para glow-box">
+<input id="brideName" placeholder="Bride Full Name">
+<input placeholder="Bride Father Name (Godi Srinuvaasarao)">
+<input placeholder="Bride Mother Name (Godi Avvamma)">
+<input placeholder="Bride Place (Razola)">
+</div>
+<button class="glow-btn" onclick="saveBride()">Submit</button>
+</section>
+
+<section class="page" id="page5">
+<h2 class="colorful">Holy Marriage Certificate</h2>
+<p class="para glow-box">
+By the grace of Lord Jesus Christ, Chiruguri Akhil and
+<span id="certBride"></span> are united in holy marriage.
+What God has joined together shall never be separated.
+</p>
+<div class="btn-row">
+<div class="glow-box">Ch. Akhil</div>
+<div class="glow-box" id="brideSign"></div>
+</div>
+<button class="glow-btn" onclick="goToPage(6)">Continue</button>
+</section>
+
+<section class="page" id="page6">
+<h2 class="colorful">Happy New Year 2026 🎊</h2>
+<p class="para glow-box">Together forever under God’s blessing.</p>
+<button class="glow-btn" onclick="goToPage(7)">Continue</button>
+</section>
+
+<section class="page" id="page7">
+<h2 class="colorful">My Wife ❤️ Naa Mudhula Pellaaama 💕</h2>
+<p class="para glow-box">Married by God, by heart, and by promise.</p>
+<div class="btn-row">
+<button class="glow-btn" onclick="emojiRain('💋')">Kiss 😘</button>
+<button class="glow-btn" onclick="emojiRain('🫂')">Hug 🫂</button>
+</div>
+</section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
